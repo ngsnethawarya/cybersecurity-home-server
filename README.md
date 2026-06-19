@@ -18,7 +18,6 @@ This repository documents my process of building a cybersecurity home server for
 - pfSense Firewall
 - Security Onion
 - Splunk
-
 ## Hardware
 
 - Dell Server
@@ -35,5 +34,4 @@ This repository documents my process of building a cybersecurity home server for
 - Digital forensics
 
 ## Progress Notes
-
 This repository will be updated as I continue building and improving the lab environment.
